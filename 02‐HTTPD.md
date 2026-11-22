@@ -14,7 +14,7 @@ Previo a cualquier modificación, se resguardó el archivo base en /root/backups
 sudo systemctl enable --now httpd
 sudo systemctl status httpd --no-pager
 
-[CAPTURA 1: Estado activo de httpd y respaldo en /root/backups_interciclo/ mostrando henry@srv-hensumi]
+<img width="1267" height="492" alt="Captura de pantalla 2026-11-22 171418" src="https://github.com/user-attachments/assets/d37c35cf-e24e-4b06-bdd7-0807433e486b" />
 
 ## 03 Aseguramiento Seguridad SELinux/Firewall
 Se habilitó el servicio http (puerto 80) de forma permanente en firewalld y se mantuvo SELinux en modo Enforcing sin deshabilitar los controles de seguridad del sistema.
@@ -23,11 +23,11 @@ sudo firewall-cmd --add-service=http --permanent
 sudo firewall-cmd --reload
 getenforce
 
-[CAPTURA 2: Reglas de firewalld con http habilitado y SELinux en Enforcing]
+<img width="467" height="345" alt="Captura de pantalla 2026-11-22 163002" src="https://github.com/user-attachments/assets/26c4760c-233f-4b89-babd-09cbca8de62b" />
 
 ## 04 Pruebas de Aceptación y Troubleshooting
 
 ### Carga de la página en el navegador desde el cliente
 Desde el navegador del equipo cliente o hospedadora se accedió mediante el nombre de dominio resuelto por DNS (http://web.hensumi.lab o http://hensumi.lab), verificando la carga de la página de Apache con el identificador y logo institucional.
 
-[CAPTURA 3: Navegador cargando el dominio con la página de Apache, identificador y logo institucional]
+<img width="1920" height="1200" alt="Captura de pantalla 2026-11-22 171511" src="https://github.com/user-attachments/assets/3ce8e67d-8831-45ff-a561-5e117501acc4" />
