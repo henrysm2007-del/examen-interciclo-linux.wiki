@@ -16,16 +16,15 @@ sudo named-checkzone hensumi.lab /var/named/hensumi.lab.zone
 sudo systemctl enable --now named
 sudo systemctl status named --no-pager
 
-[CAPTURA 1: Validación de zona / estado activo de named mostrando henry@srv-hensumi]
+<img width="1052" height="503" alt="Captura de pantalla 2026-11-22 164851" src="https://github.com/user-attachments/assets/f934c4df-5b33-4411-a9b1-23705127c9fc" />
 
 ## 03 Aseguramiento Seguridad SELinux/Firewall
 En firewalld se habilitó el tráfico DNS (puerto 53) de manera permanente para atender las consultas desde el cliente sin abrir puertos innecesarios. Así mismo, SELinux se mantuvo en modo Enforcing conservando los contextos de seguridad de los archivos de zona.
 
 sudo firewall-cmd --add-service=dns --permanent
 sudo firewall-cmd --reload
-getenforce
 
-[CAPTURA 2: Reglas de firewalld y estado Enforcing de SELinux]
+<img width="467" height="345" alt="Captura de pantalla 2026-11-22 163002" src="https://github.com/user-attachments/assets/eba36ac5-1d2c-4236-9aec-992ea6af6a2b" />
 
 ## 04 Pruebas de Aceptación y Troubleshooting
 
@@ -35,7 +34,5 @@ Desde el equipo cliente o hospedadora se comprobó la resolución directa de hen
 nslookup web.hensumi.lab 192.168.1.8
 dig @192.168.1.8 hensumi.lab
 
-[CAPTURA 3: Salida de nslookup o dig resolviendo hacia 192.168.1.8 desde el cliente]
+<img width="583" height="566" alt="Captura de pantalla 2026-11-22 164930" src="https://github.com/user-attachments/assets/a213640c-d8c8-4498-a251-50ec4370af84" />
 
-### Incidente y solución: Prioridad de IPv6 (fe80::1) en Windows
-Al realizar consultas desde Windows, el direccionamiento IPv6 (fe80::1) podía desviar o interferir en las pruebas locales hacia la máquina virtual. Apuntando explícitamente hacia 192.168.1.8 y desactivando temporalmente IPv6 en el adaptador de red de Windows, las consultas se cursaron limpiamente por IPv4.
