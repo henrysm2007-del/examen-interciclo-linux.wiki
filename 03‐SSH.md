@@ -32,6 +32,6 @@ getenforce
 ### Conexión remota SSH desde el cliente usando el dominio
 Desde la máquina cliente o hospedadora se estableció la conexión SSH hacia el nombre de dominio en el puerto personalizado 2222, verificando el acceso con henry@srv-hensumi.
 
-ssh -p 2222 henry@hensumi.lab
+ssh -p 2222 henry@hensumi
 
 <img width="1920" height="1200" alt="Captura de pantalla 2026-11-22 172547" src="https://github.com/user-attachments/assets/cadd3e4c-0295-4dff-af8c-e88311fdc97f" />
