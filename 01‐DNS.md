@@ -9,7 +9,7 @@ El servicio DNS se implementó mediante named (BIND) en el servidor srv-hensumi 
 | Configuración y respaldo | /etc/named.conf, /var/named/ y /root/backups_interciclo/named.conf.2026-11-22_1033 |
 
 ## 02 Despliegue y Configuración
-Antes de editar la configuración de named, se generó el respaldo previo en /root/backups_interciclo/named.conf.2026-11-22_1033. A continuación se configuró la zona directa hensumi.lab con los registros NS y los registros A correspondientes al servidor y a los nombres de servicio (web.hensumi.lab y el nombre asignado a SSH/administración) apuntando a 192.168.1.8, validando la sintaxis y habilitando el servicio[cite: 2, 3, 4].
+Antes de editar la configuración de named, se generó el respaldo previo en /root/backups_interciclo/named.conf.2026-11-22_1033. A continuación se configuró la zona directa hensumi.lab con los registros NS y los registros A correspondientes al servidor y a los nombres de servicio (web.hensumi.lab y el nombre asignado a SSH/administración) apuntando a 192.168.1.8, validando la sintaxis y habilitando el servicio.
 
 sudo named-checkconf
 sudo named-checkzone hensumi.lab /var/named/hensumi.lab.zone
