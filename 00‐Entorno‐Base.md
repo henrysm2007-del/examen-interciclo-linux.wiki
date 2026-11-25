@@ -1,4 +1,4 @@
-![alt](url)## 01 Arquitectura y Requisitos
+## 01 Arquitectura y Requisitos
 El servidor base del laboratorio opera sobre una distribución Linux (CentOS / RHEL) con el nombre de host srv-hensumi y el dominio interno hensumi.lab, administrado desde la cuenta henry. El equipo cuenta con la dirección IP estática 192.168.1.8 y centraliza en /root/backups_interciclo/ las copias de seguridad creadas antes de intervenir los servicios de red (named, httpd y sshd).
 
 | Parámetro | Valor asignado |
